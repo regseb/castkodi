@@ -1,1 +1,8 @@
-{}
+{
+    "notifications_unknown_title": {
+        "message": "Naməlum Xəta"
+    },
+    "menus_secondSend": {
+        "message": "İndi oynat"
+    }
+}
